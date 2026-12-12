@@ -10,7 +10,7 @@ spec:
     targetRevision: main
     path: cli_approach/apache      # Path to apache manifests
   destination:
-    server: <argocd-cluster-server-url>  # from `argocd cluster list`
+    server:  https://kubernetes.default.svc  # from `argocd cluster list`
     namespace: default
   syncPolicy:
     automated:
